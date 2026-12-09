@@ -15,23 +15,27 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='white' stroke='%231fa64a' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='white' stroke='%23147a39' stroke-width='6'/%3E%3C/svg%3E">
 <style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 
 <meta name="claude:viewport-fit-sides" content="cover">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://www.scootertamirmerkezi.com/#isletme", "name": "E-Scooter Tamir Merkezi", "alternateName": "E-Scooter Tamir Merkezi Levent", "description": "Elektrikli scooter batarya, anakart (kontrol kartı) ve motor tamiri. Metrocity AVM, Levent.", "url": "https://www.scootertamirmerkezi.com/", "telephone": "+905356471111", "email": "info@scootertamirmerkezi.com", "address": {"@type": "PostalAddress", "streetAddress": "Büyükdere Cad. No:171, Metrocity AVM", "addressLocality": "Beşiktaş", "addressRegion": "İstanbul", "addressCountry": "TR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"}], "hasMap": "https://www.google.com/maps/search/?api=1&query=E-Scooter+Tamir+Merkezi+Levent+Metrocity", "image": "https://www.scootertamirmerkezi.com/paylasim.png", "areaServed": [{"@type": "Place", "name": "Levent"}, {"@type": "Place", "name": "Şişli"}, {"@type": "Place", "name": "Beşiktaş"}, {"@type": "Place", "name": "Kağıthane"}, {"@type": "Place", "name": "Sarıyer"}, {"@type": "City", "name": "İstanbul"}, {"@type": "Country", "name": "Türkiye"}], "knowsAbout": ["Elektrikli scooter batarya tamiri", "Scooter BMS onarımı", "Scooter kontrol kartı tamiri", "Scooter motor tamiri"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap"></noscript>
 <style>
 /* Layout: ferah, yuvarlak; kahramanda hücre hücre dolan batarya kartı, süreç metro hattı gibi duraklar */
 :root{
   --bg:#f6f8f5; --card:#ffffff; --ink:#0f2a43; --muted:#5a6b78; --line:#dde4e0;
-  --m2:#1fa64a; --m2-soft:#e3f4e8; --stop:#ffffff; --hot:#ff5a4e;
+  --m2:#147a39; --m2-soft:#e3f4e8; --stop:#ffffff; --hot:#c42f25; --on-m2:#fff; --on-hot:#fff;
   --display:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif;
   --body:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1724;--card:#12212f;--ink:#e8f0f5;--muted:#93a6b4;--line:#22384a;--m2:#36c565;--m2-soft:#123323;--stop:#0b1724;--hot:#ff7469;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b1724;--card:#12212f;--ink:#e8f0f5;--muted:#93a6b4;--line:#22384a;--m2:#36c565;--m2-soft:#123323;--stop:#0b1724;--hot:#ff7469;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1724;--card:#12212f;--ink:#e8f0f5;--muted:#93a6b4;--line:#22384a;--m2:#36c565;--m2-soft:#123323;--stop:#0b1724;--hot:#ff7469;--on-m2:#0b1724;--on-hot:#0b1724;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1724;--card:#12212f;--ink:#e8f0f5;--muted:#93a6b4;--line:#22384a;--m2:#36c565;--m2-soft:#123323;--stop:#0b1724;--hot:#ff7469;--on-m2:#0b1724;--on-hot:#0b1724;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
@@ -41,7 +45,7 @@ a{color:inherit}
 h1,h2,h3{font-family:var(--display);margin:0;line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
 h2{font-size:clamp(1.9rem,4.5vw,2.8rem)}
 .pill{display:inline-flex;align-items:center;gap:.5rem;font:700 .82rem var(--display);padding:.35rem .8rem;border-radius:99px;background:var(--m2-soft);color:var(--m2)}
-.pill .m{background:var(--m2);color:#fff;border-radius:6px;padding:.05rem .4rem;font-size:.75rem}
+.pill .m{background:var(--m2);color:var(--on-m2);border-radius:6px;padding:.05rem .4rem;font-size:.75rem}
 
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
@@ -56,16 +60,16 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:col
 .hero p{font-size:1.15rem;color:var(--muted);max-width:30em;margin:0 0 1.6rem}
 .btns{display:flex;flex-wrap:wrap;gap:.8rem}
 .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.4rem;border-radius:99px;font-weight:700;text-decoration:none;font-size:1rem}
-.btn-main{background:var(--m2);color:#fff}
+.btn-main{background:var(--m2);color:var(--on-m2)}
 .btn-alt{border:2px solid var(--line);background:var(--card)}
 .btn svg{width:20px;height:20px}
 .alt-menu{margin-top:2.5rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:.95rem;line-height:2.1;color:var(--muted)}
 .alt-menu a{color:var(--ink)}
 .btn-kod{background:var(--ink);color:var(--bg)}
-.btn-teshis{background:var(--hot);color:#fff}
+.btn-teshis{background:var(--hot);color:var(--on-hot)}
 .bat-link{font-weight:700;color:var(--m2);text-align:center}
 .kod-serit{display:block;background:var(--ink);color:var(--bg);text-decoration:none;text-align:center;padding:.7rem 16px;font-weight:700;font-size:.98rem;line-height:1.4}
-.kod-serit span{display:inline-block;margin-left:.6rem;padding:.25rem .9rem;border-radius:99px;background:var(--m2);color:#fff;white-space:nowrap}
+.kod-serit span{display:inline-block;margin-left:.6rem;padding:.25rem .9rem;border-radius:99px;background:var(--m2);color:var(--on-m2);white-space:nowrap}
 .kod-serit:hover span{filter:brightness(1.1)}
 .score{margin-top:1.5rem;color:var(--muted);font-size:.95rem}.score b{color:var(--ink)}
 
@@ -104,7 +108,7 @@ section{padding-block:4rem}
 /* süreç kartları */
 .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
 .flow li{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:1.5rem;display:flex;flex-direction:column;gap:.55rem;min-width:0}
-.fi{width:52px;height:52px;border-radius:16px;background:var(--m2);color:#fff;display:grid;place-items:center;margin-bottom:.3rem}
+.fi{width:52px;height:52px;border-radius:16px;background:var(--m2);color:var(--on-m2);display:grid;place-items:center;margin-bottom:.3rem}
 .fi svg{width:26px;height:26px}
 .fs{font:700 .78rem var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--m2)}
 .flow h3{font-size:1.25rem}
@@ -129,7 +133,7 @@ section{padding-block:4rem}
 
 .sym-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem}
 .sym{display:flex;gap:.9rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem}
-.sym .b{flex:none;width:40px;height:40px;border-radius:12px;background:var(--hot);color:#fff;display:grid;place-items:center;font:800 .78rem var(--display)}
+.sym .b{flex:none;width:40px;height:40px;border-radius:12px;background:var(--hot);color:var(--on-hot);display:grid;place-items:center;font:800 .78rem var(--display)}
 .sym b{display:block}.sym span{color:var(--muted);font-size:.92rem}
 
 .brands{display:flex;flex-wrap:wrap;gap:.6rem}
@@ -143,11 +147,11 @@ section{padding-block:4rem}
 .rev figcaption{margin-top:auto;font-weight:700}
 @media (max-width:860px){.reviews{grid-template-columns:1fr}}
 
-.contact{background:var(--m2);color:#fff;border-radius:36px;margin-inline:max(16px,env(safe-area-inset-left,0px));padding-block:3rem}
+.contact{background:var(--m2);color:var(--on-m2);border-radius:36px;margin-inline:max(16px,env(safe-area-inset-left,0px));padding-block:3rem}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
-.contact h2{color:#fff}
+.contact h2{color:var(--on-m2)}
 .contact dl{display:grid;gap:1rem;margin:1.5rem 0 0}
-.contact dt{font:700 .78rem var(--display);letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.contact dt{font:700 .78rem var(--display);letter-spacing:.1em;text-transform:uppercase}
 .contact dd{margin:0;font-size:1.05rem}
 .tel{font:800 2.3rem/1 var(--display)}
 form{background:var(--card);color:var(--ink);border-radius:24px;padding:1.6rem;display:grid;gap:1rem;min-width:0}
